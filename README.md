@@ -14,7 +14,7 @@
 <p align="center">
   <a href="https://arxiv.org/abs/2609.28923"><img src="https://img.shields.io/badge/arXiv-2609.28923-A42C25?style=flat&amp;logo=arxiv&amp;logoColor=white" alt="arXiv"></a>
   <a href="https://arxiv.org/pdf/2609.28923"><img src="https://img.shields.io/badge/Paper-PDF-yellow?style=flat&amp;logo=arxiv&amp;logoColor=white" alt="Paper PDF"></a>
-  <a href="https://neu-vi.github.io/ViRDM/"><img src="https://img.shields.io/badge/Project-Page-orange?style=flat&amp;logo=googlechrome&amp;logoColor=white" alt="Project page"></a>
+  <a href="https://neu-3dvi.github.io/ViRDM/"><img src="https://img.shields.io/badge/Project-Page-orange?style=flat&amp;logo=googlechrome&amp;logoColor=white" alt="Project page"></a>
   <a href="https://github.com/neu-vi/ViRDM"><img src="https://img.shields.io/badge/GitHub-Code-black?style=flat&amp;logo=github&amp;logoColor=white" alt="GitHub code"></a>
   <a href="https://huggingface.co/cr8br0ze/ViRDM"><img src="https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?style=flat&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face models"></a>
   <img src="https://visitor-badge.laobi.icu/badge?page_id=neu-vi.ViRDM&amp;left_color=gray&amp;right_color=blue" alt="Visitors">
